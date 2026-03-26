@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kimberly Resume</title>
+  <style>
+    body { font-family: Arial; background-color: #ffeef2; }
+    .container {
+      background: white;
+      width: 60%;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+    }
+    img { width: 150px; border-radius: 50%; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="profile.jpg">
+    <h1>Kimberly</h1>
+    <p><strong>Student ID:</strong> 111054075</p>
+    <h2>Education</h2>
+    <p>Asia University – Fashion Design</p>
+    <h2>Skills</h2>
+    <p>Drawing, Sewing</p>
+  </div>
+</body>
+</html>
